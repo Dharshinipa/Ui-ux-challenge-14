@@ -1,0 +1,121 @@
+# 🎨 Basic Radio Button Group - UI/UX Challenge #13
+
+This project is part of my **120 Days UI/UX Challenge** (Challenge #13).  
+The task is to design a **basic group of radio buttons** for selecting a single option from several choices.
+
+---
+
+## 📌 Challenge Description
+- Design a simple group of **radio buttons**.
+- Each option includes:
+  - Circular radio button icon.
+  - Corresponding label text.
+- Show a **visual indication** of the selected option.
+- Example labels: `"Option A"`, `"Option B"`, `"Option C"`  
+  or `"Male"`, `"Female"`, `"Other"`
+
+---
+
+## 🛠️ Tools Used
+- **Figma** (for UI/UX design)
+- Dummy text and shapes (no backend required)
+
+---
+
+## 🖼️ Preview
+(Add your screenshot here once designed in Figma → export as `preview.png`)
+
+---
+
+## 🚀 How to Recreate This UI
+
+### Step 1: Create a Frame
+- Open **Figma** → New File.
+- Insert a **Frame** (`F`) with a simple size (e.g., 400x300px).
+- Add a heading text: `"Select an Option"` (optional).
+
+### Step 2: Add Radio Buttons
+- Draw a **circle** (`O` key or Ellipse Tool).
+- Set size: **20x20px**.
+- Add a border (Stroke: `#333`, 2px).
+- Keep Fill: **None**.
+- Duplicate it 3 times vertically.
+
+### Step 3: Add Selection Indicator
+- Inside the first circle, add a **smaller filled circle** (10x10px).
+- Fill color: `#E63946` (Red) to indicate **selected option**.
+- Leave the others empty (unselected).
+
+### Step 4: Add Labels
+- Next to each circle, add a text label:
+  - Option A
+  - Option B
+  - Option C  
+  (or Male / Female / Other)
+- Align them properly with Auto-Layout (Shift + A).
+
+### Step 5: Organize with Auto Layout
+- Select each row (circle + label) → `Shift + A` → Horizontal Auto Layout.
+- Then wrap all rows inside a **Vertical Auto Layout** for spacing (16px gap).
+
+### Step 6: Styling
+- Font: **Inter / Roboto**, size 16px.
+- Spacing between button & label: **8px**.
+- Hover effect (optional): Change border color to light red on hover.
+
+---
+
+## ✅ Final Output
+You should now see:
+- A **group of 3 radio buttons**.
+- One option clearly selected.
+- Others unselected.
+
+---
+
+## 📌 Next Steps
+- Try adding more options (e.g., Subscription Plan: Basic, Standard, Premium).
+- Experiment with colors (primary brand colors).
+- Export design as `.png` or `.svg`.
+
+---
+
+# Step-by-Step UI/UX Instructions for Basic Radio Button Group
+
+## 1. Setup
+- Open **Figma**
+- Create a new Frame: `400 x 300px`
+
+## 2. Radio Button Structure
+- Draw a **circle** (20x20px)
+- Add **stroke: 2px, color: #333**
+- Fill: None
+- Duplicate 3 times vertically
+
+## 3. Selected State
+- Inside the first circle, draw another circle (10x10px)
+- Fill: `#E63946` (red)
+- Place it in the center → indicates **selected**
+
+## 4. Labels
+- Add text next to each circle:
+  - Option A
+  - Option B
+  - Option C
+- Font: Inter / Roboto
+- Size: 16px
+- Color: `#111`
+
+## 5. Auto Layout
+- Select (Circle + Label) → `Shift + A` → Horizontal Layout
+- Then group all rows → `Shift + A` → Vertical Layout
+- Set spacing:
+  - Between button & label: 8px
+  - Between rows: 16px
+
+## 6. Polish
+- Align everything center-left
+- Optional: Add a heading `"Select an Option"`
+
+## 🎉 Done!
+You now have a clean **Radio Button Group** UI design.
